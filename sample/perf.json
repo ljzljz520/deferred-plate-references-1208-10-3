@@ -1,0 +1,239 @@
+{
+  "latency": {
+    "budget_ms": 150.0,
+    "details": [
+      {
+        "fig_id": "FIG001",
+        "jump": "plate1",
+        "latency_ms": 5.698
+      },
+      {
+        "fig_id": "FIG002",
+        "jump": "plate1",
+        "latency_ms": 5.675
+      },
+      {
+        "fig_id": "FIG003",
+        "jump": "plate2",
+        "latency_ms": 5.994
+      },
+      {
+        "fig_id": "FIG004",
+        "jump": "plate3",
+        "latency_ms": 5.957
+      },
+      {
+        "fig_id": "FIG005",
+        "jump": "plate3",
+        "latency_ms": 5.894
+      },
+      {
+        "fig_id": "FIG006",
+        "jump": "plate4",
+        "latency_ms": 9.777
+      },
+      {
+        "fig_id": "FIG007",
+        "jump": "plate4",
+        "latency_ms": 6.575
+      },
+      {
+        "fig_id": "FIG008",
+        "jump": "plate5",
+        "latency_ms": 7.307
+      },
+      {
+        "fig_id": "FIG009",
+        "jump": "plate6",
+        "latency_ms": 6.476
+      },
+      {
+        "fig_id": "FIG010",
+        "jump": "plate6",
+        "latency_ms": 6.206
+      },
+      {
+        "fig_id": "FIG011",
+        "jump": "plate7",
+        "latency_ms": 7.665
+      },
+      {
+        "fig_id": "FIG012",
+        "jump": "plate1",
+        "latency_ms": 15.877
+      },
+      {
+        "fig_id": "FIG013",
+        "jump": "plate1",
+        "latency_ms": 11.73
+      },
+      {
+        "fig_id": "FIG014",
+        "jump": "plate2",
+        "latency_ms": 9.182
+      },
+      {
+        "fig_id": "FIG015",
+        "jump": "plate2",
+        "latency_ms": 9.125
+      },
+      {
+        "fig_id": "FIG016",
+        "jump": "plate3",
+        "latency_ms": 10.36
+      },
+      {
+        "fig_id": "FIG017",
+        "jump": "plate3",
+        "latency_ms": 11.355
+      },
+      {
+        "fig_id": "FIG018",
+        "jump": "plate4",
+        "latency_ms": 10.963
+      },
+      {
+        "fig_id": "FIG019",
+        "jump": "plate5",
+        "latency_ms": 12.62
+      },
+      {
+        "fig_id": "FIG020",
+        "jump": "plate5",
+        "latency_ms": 11.15
+      },
+      {
+        "fig_id": "FIG021",
+        "jump": "plate6",
+        "latency_ms": 7.801
+      },
+      {
+        "fig_id": "FIG022",
+        "jump": "plate6",
+        "latency_ms": 7.151
+      },
+      {
+        "fig_id": "FIG023",
+        "jump": "plate7",
+        "latency_ms": 8.685
+      },
+      {
+        "fig_id": "FIG024",
+        "jump": "plate8",
+        "latency_ms": 7.41
+      },
+      {
+        "fig_id": "FIG001",
+        "jump": "plate1",
+        "latency_ms": 6.625
+      },
+      {
+        "fig_id": "FIG002",
+        "jump": "plate1",
+        "latency_ms": 10.17
+      },
+      {
+        "fig_id": "FIG003",
+        "jump": "plate2",
+        "latency_ms": 6.765
+      },
+      {
+        "fig_id": "FIG004",
+        "jump": "plate3",
+        "latency_ms": 7.226
+      },
+      {
+        "fig_id": "FIG005",
+        "jump": "plate3",
+        "latency_ms": 6.71
+      },
+      {
+        "fig_id": "FIG006",
+        "jump": "plate4",
+        "latency_ms": 7.84
+      },
+      {
+        "fig_id": "FIG007",
+        "jump": "plate4",
+        "latency_ms": 7.21
+      },
+      {
+        "fig_id": "FIG008",
+        "jump": "plate5",
+        "latency_ms": 6.605
+      },
+      {
+        "fig_id": "FIG009",
+        "jump": "plate6",
+        "latency_ms": 11.056
+      },
+      {
+        "fig_id": "FIG010",
+        "jump": "plate6",
+        "latency_ms": 9.809
+      },
+      {
+        "fig_id": "FIG011",
+        "jump": "plate7",
+        "latency_ms": 11.839
+      },
+      {
+        "fig_id": "FIG012",
+        "jump": "plate1",
+        "latency_ms": 12.139
+      },
+      {
+        "fig_id": "FIG013",
+        "jump": "plate1",
+        "latency_ms": 9.003
+      },
+      {
+        "fig_id": "FIG014",
+        "jump": "plate2",
+        "latency_ms": 8.478
+      },
+      {
+        "fig_id": "FIG015",
+        "jump": "plate2",
+        "latency_ms": 10.722
+      },
+      {
+        "fig_id": "FIG016",
+        "jump": "plate3",
+        "latency_ms": 7.952
+      }
+    ],
+    "final_hash_matches_baseline": true,
+    "max_ms": 15.877,
+    "p50_ms": 7.896,
+    "p95_ms": 12.596,
+    "runs": 40,
+    "within_budget": true,
+    "workers": 4
+  },
+  "meets_requirements": true,
+  "throughput_paced": {
+    "bytes": 8411727,
+    "elapsed_s": 1.6443,
+    "hash": "b4edc88294ad6b59bba874e47aed3dc5fecf319e3a65da3ba3376df5f1554b82",
+    "input_rate_mib_s": 5.0,
+    "kept_up": true,
+    "paced": true,
+    "processing_s": 0.423,
+    "target_rate_mib_s": 5.0,
+    "throughput_mib_s": 18.96,
+    "workers": 4
+  },
+  "throughput_unpaced": {
+    "bytes": 8411727,
+    "elapsed_s": 0.4846,
+    "hash": "b4edc88294ad6b59bba874e47aed3dc5fecf319e3a65da3ba3376df5f1554b82",
+    "input_rate_mib_s": 16.55,
+    "kept_up": true,
+    "paced": false,
+    "processing_s": 0.4833,
+    "target_rate_mib_s": 5.0,
+    "throughput_mib_s": 16.6,
+    "workers": 4
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "corrected_figure": {
+    "fig_id": "FIG007",
+    "new_height": 560,
+    "new_width": 339,
+    "old_height": 196,
+    "old_width": 219
+  },
+  "encoding": "utf-8",
+  "figures": {
+    "FIG001": {
+      "caption": "題簽譶狐娪辄盞",
+      "height": 147,
+      "width": 217
+    },
+    "FIG002": {
+      "caption": "題簽譶狐娪辄盞常",
+      "height": 192,
+      "width": 254
+    },
+    "FIG003": {
+      "caption": "題簽譶狐娪辄盞常鎒",
+      "height": 237,
+      "width": 291
+    },
+    "FIG004": {
+      "caption": "題簽譶狐娪辄盞常鎒竬",
+      "height": 282,
+      "width": 328
+    },
+    "FIG005": {
+      "caption": "題簽譶狐娪辄",
+      "height": 106,
+      "width": 365
+    },
+    "FIG006": {
+      "caption": "題簽譶狐娪辄盞",
+      "height": 151,
+      "width": 182
+    },
+    "FIG007": {
+      "caption": "題簽譶狐娪辄盞常",
+      "height": 196,
+      "width": 219
+    },
+    "FIG008": {
+      "caption": "題簽譶狐娪辄盞常鎒",
+      "height": 241,
+      "width": 256
+    },
+    "FIG009": {
+      "caption": "春江花月夜",
+      "height": 286,
+      "width": 293
+    },
+    "FIG010": {
+      "caption": "題簽譶狐娪辄",
+      "height": 110,
+      "width": 330
+    },
+    "FIG011": {
+      "caption": "題簽譶狐娪辄盞",
+      "height": 155,
+      "width": 367
+    },
+    "FIG012": {
+      "caption": "題簽譶狐娪辄盞常",
+      "height": 200,
+      "width": 184
+    },
+    "FIG013": {
+      "caption": "題簽譶狐娪辄盞常鎒",
+      "height": 245,
+      "width": 221
+    },
+    "FIG014": {
+      "caption": "春江花月夜",
+      "height": 290,
+      "width": 258
+    },
+    "FIG015": {
+      "caption": "題簽譶狐娪辄",
+      "height": 114,
+      "width": 295
+    },
+    "FIG016": {
+      "caption": "題簽譶狐娪辄盞",
+      "height": 159,
+      "width": 332
+    },
+    "FIG017": {
+      "caption": "題簽譶狐娪辄盞常",
+      "height": 204,
+      "width": 369
+    },
+    "FIG018": {
+      "caption": "題簽譶狐娪辄盞常鎒",
+      "height": 249,
+      "width": 186
+    },
+    "FIG019": {
+      "caption": "題簽譶狐娪辄盞常鎒竬",
+      "height": 294,
+      "width": 223
+    },
+    "FIG020": {
+      "caption": "題簽譶狐娪辄",
+      "height": 119,
+      "width": 260
+    },
+    "FIG021": {
+      "caption": "題簽譶狐娪辄盞",
+      "height": 164,
+      "width": 297
+    },
+    "FIG022": {
+      "caption": "題簽譶狐娪辄盞常",
+      "height": 209,
+      "width": 334
+    },
+    "FIG023": {
+      "caption": "題簽譶狐娪辄盞常鎒",
+      "height": 254,
+      "width": 371
+    },
+    "FIG024": {
+      "caption": "題簽譶狐娪辄盞常鎒竬",
+      "height": 299,
+      "width": 188
+    }
+  },
+  "forward_reference": {
+    "fig_id": "FIG023",
+    "lead_sections": 2
+  },
+  "lock_page": 5,
+  "pages": 30,
+  "shared_title": "春江花月夜",
+  "shared_title_figures": [
+    "FIG009",
+    "FIG014"
+  ],
+  "truncated_figure": "FIG021"
+}
