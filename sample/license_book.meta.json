@@ -1,0 +1,107 @@
+{
+  "bytes": 11255,
+  "change_cids": [
+    "CHG0000",
+    "CHG0001",
+    "CHG0002",
+    "CHG0003",
+    "CHG0004",
+    "CHG0005"
+  ],
+  "change_plan": [
+    {
+      "category": 0,
+      "cid": "CHG0000",
+      "index": 20,
+      "new_times": 2,
+      "new_usage": "COVER",
+      "rid": "CR000020"
+    },
+    {
+      "category": 1,
+      "cid": "CHG0001",
+      "collides_with": "CR000061",
+      "index": 60,
+      "key": "IS113|FIG000062|INNER",
+      "rid": "CR000060"
+    },
+    {
+      "category": 2,
+      "cid": "CHG0002",
+      "index": 100,
+      "order": "revoke_then_change",
+      "rid": "CR000100"
+    },
+    {
+      "category": 3,
+      "cid": "CHG0003",
+      "index": 140,
+      "rid": "CR000140",
+      "target": "GHOST-CHG-0003"
+    },
+    {
+      "category": 4,
+      "cid": "CHG0004",
+      "index": 180,
+      "order": "change_then_old_grant",
+      "rid": "CR000180"
+    },
+    {
+      "category": 0,
+      "cid": "CHG0005",
+      "index": 220,
+      "new_times": 2,
+      "new_usage": "COVER",
+      "rid": "CR000220"
+    }
+  ],
+  "changes": 6,
+  "expected_counts": {
+    "business_key_collision": 1,
+    "change_after_revoke": 1,
+    "change_declaration": 6,
+    "change_without_record": 1,
+    "duplicate_delivery": 8,
+    "revocation_record": 13,
+    "revoke_without_record": 2,
+    "stale_version": 1
+  },
+  "normal_revokes": [
+    18,
+    36,
+    55,
+    73,
+    92,
+    110,
+    129,
+    147,
+    166,
+    184,
+    203,
+    221
+  ],
+  "orphan_revokes": [
+    "GHOST-REV-01",
+    "GHOST-REV-02"
+  ],
+  "records": 240,
+  "redelivery_indices": [
+    26,
+    53,
+    80,
+    106,
+    133,
+    160,
+    186,
+    213
+  ],
+  "seed": 20261210,
+  "special_positions": [
+    20,
+    60,
+    100,
+    140,
+    180,
+    220
+  ]
+}
